@@ -1,0 +1,17 @@
+C:\Users\SISTEMAS\Desktop\Actividad 2 Desarrollo de Software Jose Leal\FarmaciaPedidos\FarmaciaPedidos\bin\Debug\net8.0-windows\FarmaciaPedidos.exe
+C:\Users\SISTEMAS\Desktop\Actividad 2 Desarrollo de Software Jose Leal\FarmaciaPedidos\FarmaciaPedidos\bin\Debug\net8.0-windows\FarmaciaPedidos.deps.json
+C:\Users\SISTEMAS\Desktop\Actividad 2 Desarrollo de Software Jose Leal\FarmaciaPedidos\FarmaciaPedidos\bin\Debug\net8.0-windows\FarmaciaPedidos.runtimeconfig.json
+C:\Users\SISTEMAS\Desktop\Actividad 2 Desarrollo de Software Jose Leal\FarmaciaPedidos\FarmaciaPedidos\bin\Debug\net8.0-windows\FarmaciaPedidos.dll
+C:\Users\SISTEMAS\Desktop\Actividad 2 Desarrollo de Software Jose Leal\FarmaciaPedidos\FarmaciaPedidos\bin\Debug\net8.0-windows\FarmaciaPedidos.pdb
+C:\Users\SISTEMAS\Desktop\Actividad 2 Desarrollo de Software Jose Leal\FarmaciaPedidos\FarmaciaPedidos\obj\Debug\net8.0-windows\FarmaciaPedidos.Form1.resources
+C:\Users\SISTEMAS\Desktop\Actividad 2 Desarrollo de Software Jose Leal\FarmaciaPedidos\FarmaciaPedidos\obj\Debug\net8.0-windows\FarmaciaPedidos.csproj.GenerateResource.cache
+C:\Users\SISTEMAS\Desktop\Actividad 2 Desarrollo de Software Jose Leal\FarmaciaPedidos\FarmaciaPedidos\obj\Debug\net8.0-windows\FarmaciaPedidos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SISTEMAS\Desktop\Actividad 2 Desarrollo de Software Jose Leal\FarmaciaPedidos\FarmaciaPedidos\obj\Debug\net8.0-windows\FarmaciaPedidos.AssemblyInfoInputs.cache
+C:\Users\SISTEMAS\Desktop\Actividad 2 Desarrollo de Software Jose Leal\FarmaciaPedidos\FarmaciaPedidos\obj\Debug\net8.0-windows\FarmaciaPedidos.AssemblyInfo.cs
+C:\Users\SISTEMAS\Desktop\Actividad 2 Desarrollo de Software Jose Leal\FarmaciaPedidos\FarmaciaPedidos\obj\Debug\net8.0-windows\FarmaciaPedidos.csproj.CoreCompileInputs.cache
+C:\Users\SISTEMAS\Desktop\Actividad 2 Desarrollo de Software Jose Leal\FarmaciaPedidos\FarmaciaPedidos\obj\Debug\net8.0-windows\FarmaciaPedidos.dll
+C:\Users\SISTEMAS\Desktop\Actividad 2 Desarrollo de Software Jose Leal\FarmaciaPedidos\FarmaciaPedidos\obj\Debug\net8.0-windows\refint\FarmaciaPedidos.dll
+C:\Users\SISTEMAS\Desktop\Actividad 2 Desarrollo de Software Jose Leal\FarmaciaPedidos\FarmaciaPedidos\obj\Debug\net8.0-windows\FarmaciaPedidos.pdb
+C:\Users\SISTEMAS\Desktop\Actividad 2 Desarrollo de Software Jose Leal\FarmaciaPedidos\FarmaciaPedidos\obj\Debug\net8.0-windows\FarmaciaPedidos.genruntimeconfig.cache
+C:\Users\SISTEMAS\Desktop\Actividad 2 Desarrollo de Software Jose Leal\FarmaciaPedidos\FarmaciaPedidos\obj\Debug\net8.0-windows\ref\FarmaciaPedidos.dll
+C:\Users\SISTEMAS\Desktop\Actividad 2 Desarrollo de Software Jose Leal\FarmaciaPedidos\FarmaciaPedidos\obj\Debug\net8.0-windows\FarmaciaPedidos.FormResumen.resources
